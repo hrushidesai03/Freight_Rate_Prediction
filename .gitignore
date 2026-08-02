@@ -1,6 +1,7 @@
 data/
 models/
-outputs/
+outputs/*
+!outputs/validation_predictions.csv
 scorer_results/
 venv/
 __pycache__/
