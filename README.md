@@ -11,7 +11,7 @@ The project implements a complete pipeline: data cleaning, feature engineering, 
 comparison, time-based validation, and inference on unseen data.
 
 ## Project Structure
-
+'''
 freight-rate-assessment/
 ├── data/ Input CSVs (not tracked; see Setup)
 ├── notebooks/
@@ -27,6 +27,7 @@ freight-rate-assessment/
 ├── score.py Provided scoring and validation script
 ├── requirements.txt
 └── README.md
+'''
 
 
 ## Requirements
